@@ -16,7 +16,7 @@ Loja virtual em JavaScript puro, sem framework, feita em dupla. Carrinho com con
 
 Dois sites vitrine em que a rolagem conduz a história: sequências de quadros desenhadas em canvas e sincronizadas com GSAP ScrollTrigger. Versão mais leve dos quadros para celular, suporte a "reduzir movimento". Vite e TypeScript, com deploy no GitHub Pages por GitHub Actions.
 
-#### [Guilherme Advogados](https://github.com/Guisantosss/SiteAdvogado)
+#### [Site para escritório de advocacia (cliente fictício)](https://github.com/Guisantosss/SiteAdvogado)
 
 Landing page com uma balança em latão modelada por código em Three.js, com brilho (bloom) e interação por arrastar. Sem WebGL ou com movimento reduzido, a página troca o 3D por uma foto. HTML, CSS e JavaScript puros, sem etapa de build.
 
