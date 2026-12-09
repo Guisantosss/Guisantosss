@@ -1,6 +1,6 @@
 ### Guilherme Santos
 
-Desenvolvedor front-end em Porto Alegre. Construo interfaces completas em JavaScript e TypeScript, do layout ao deploy automatizado, com testes e documentação desde o primeiro commit.
+Desenvolvedor web em Porto Alegre. Construo aplicações completas em JavaScript e TypeScript, do layout ao deploy automatizado, com testes e documentação desde o primeiro commit.
 
 Formando em Análise e Desenvolvimento de Sistemas (Anhanguera, jan/2027) e Programador Front-End pelo SENAI. Hoje aprofundando Java e SQL e estudando aplicações com IA.
 
@@ -35,4 +35,4 @@ Landing page com uma balança em latão modelada por código em Three.js, com br
 - Acessibilidade e desempenho como requisito, não como extra.
 - Uso IA como ferramenta de desenvolvimento; as decisões e a revisão do código são minhas.
 
-[LinkedIn](https://lnkd.in/p/dPY9SMVu)
+[LinkedIn](https://www.linkedin.com/in/guilherme-santos-9a9009423/)
