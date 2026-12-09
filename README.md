@@ -1,16 +1,38 @@
-## Hi there 👋
+### Guilherme Santos
 
-<!--
-**Guisantosss/Guisantosss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor front-end em Porto Alegre. Construo interfaces completas em JavaScript e TypeScript, do layout ao deploy automatizado, com testes e documentação desde o primeiro commit.
 
-Here are some ideas to get you started:
+Formando em Análise e Desenvolvimento de Sistemas (Anhanguera, jan/2027) e Programador Front-End pelo SENAI. Hoje aprofundando Java e SQL e estudando aplicações com IA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### [Gôndola](https://github.com/Guisantosss/ecomerce-senai-v2) · [ver no ar](https://guisantosss.github.io/ecomerce-senai-v2/)
+
+Loja virtual em JavaScript puro, sem framework, feita em dupla. Carrinho com controle de estoque salvo no navegador, frete calculado pela distância real até a loja mais próxima (fórmula de Haversine), mapa com Leaflet e gráficos com Chart.js.
+
+15 módulos JS, 43 testes com `node:test`, 140 commits em git-flow com 35 branches de feature e 17 versões marcadas com changelog.
+
+#### [Moído e Crema](https://github.com/Guisantosss/MeusSites) · [Moído](https://guisantosss.github.io/MeusSites/moido-site/) · [Crema](https://guisantosss.github.io/MeusSites/cafe-site/)
+
+Dois sites vitrine em que a rolagem conduz a história: sequências de quadros desenhadas em canvas e sincronizadas com GSAP ScrollTrigger. Versão mais leve dos quadros para celular, suporte a "reduzir movimento". Vite e TypeScript, com deploy no GitHub Pages por GitHub Actions.
+
+#### [Guilherme Advogados](https://github.com/Guisantosss/SiteAdvogado)
+
+Landing page com uma balança em latão modelada por código em Three.js, com brilho (bloom) e interação por arrastar. Sem WebGL ou com movimento reduzido, a página troca o 3D por uma foto. HTML, CSS e JavaScript puros, sem etapa de build.
+
+---
+
+**No dia a dia:** JavaScript · TypeScript · HTML · CSS · Git
+
+**Aprofundando:** Java · SQL · MySQL
+
+**Ferramentas:** Vite · GSAP · Three.js · Chart.js · Leaflet · GitHub Actions · node:test
+
+**Como trabalho**
+
+- Commits pequenos no padrão Conventional Commits e git-flow com pull requests.
+- Documentação junto do código: README, changelog e guia de cada projeto.
+- Acessibilidade e desempenho como requisito, não como extra.
+- Uso IA como ferramenta de desenvolvimento; as decisões e a revisão do código são minhas.
+
+[LinkedIn](https://lnkd.in/p/dPY9SMVu)
